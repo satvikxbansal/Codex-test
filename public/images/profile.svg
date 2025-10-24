@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title">
+  <title>Abstract profile illustration</title>
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="100" fill="#0f172a" />
+  <circle cx="100" cy="80" r="40" fill="url(#gradient)" opacity="0.8" />
+  <path d="M40 170c18-32 60-48 120-18" stroke="#22d3ee" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.4" />
+  <circle cx="65" cy="70" r="12" fill="#22d3ee" opacity="0.6" />
+  <circle cx="135" cy="55" r="9" fill="#a855f7" opacity="0.6" />
+</svg>
