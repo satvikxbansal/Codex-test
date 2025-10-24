@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
+
+a {
+  @apply text-teal-400 transition-colors hover:text-teal-300;
+}
+
+.prose {
+  @apply max-w-none text-slate-200;
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4 {
+  @apply text-slate-50 font-semibold;
+}
+
+.prose p {
+  @apply text-slate-200 leading-relaxed;
+}
+
+.prose pre {
+  @apply bg-slate-900 border border-slate-800;
+}
+
+.prose code {
+  @apply text-teal-300;
+}
